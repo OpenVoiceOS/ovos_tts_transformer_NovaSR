@@ -54,7 +54,9 @@ The plugin replaces each `.wav` in the input path with `_sr.wav`:
 
 For a path without `.wav`, the output path is the input path.
 The plugin then writes WAV data over the input file.
-`ovos-audio` also runs the chain on sounds queued with `ovos.audio.queue`, and these can be MP3 or OGG files.
+`ovos-audio` also runs the chain on sounds that a client queues with `ovos.audio.queue`.
+Releases before 2.1.0a1, for example 1.2.0, use the topic `mycroft.audio.queue` instead.
+These sounds can be MP3 or OGG files.
 Keep a copy of your sound files when you enable this plugin.
 
 ## Sample rate

@@ -21,7 +21,8 @@ See [Output path](docs/audio-processing.md#output-path) before you enable it.
 The package is not on PyPI.
 Install it from a clone of the repository, in the environment that runs `ovos-audio`.
 You need `git`, because `requirements.txt` takes NovaSR from the `main` branch of its GitHub repository.
-NovaSR depends on PyTorch.
+NovaSR depends on PyTorch, and it reads audio files with `torchaudio` and TorchCodec.
+TorchCodec needs the FFmpeg shared libraries, so install FFmpeg on the system too.
 
 ```bash
 git clone https://github.com/OpenVoiceOS/ovos_tts_transformer_NovaSR
