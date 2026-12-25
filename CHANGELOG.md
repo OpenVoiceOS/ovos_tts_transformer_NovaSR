@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.3a3](https://github.com/OpenVoiceOS/ovos_tts_transformer_NovaSR/tree/0.0.3a3) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos_tts_transformer_NovaSR/compare/0.0.3a2...0.0.3a3)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#13](https://github.com/OpenVoiceOS/ovos_tts_transformer_NovaSR/pull/13) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.3a2](https://github.com/OpenVoiceOS/ovos_tts_transformer_NovaSR/tree/0.0.3a2) (2026-09-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos_tts_transformer_NovaSR/compare/0.0.3a1...0.0.3a2)
